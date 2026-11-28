@@ -1,6 +1,6 @@
 # Smart Eco-Pharma Hub
 
-> An AI-powered, zero-budget pharmaceutical workflow platform that combines an **OTC inventory & drug-catalogue system**, **IoT cold-chain sensor monitoring**, and a **GPT-4o pharmacovigilance / drug-interaction risk engine** — built end-to-end by an 8-person university team across 5 phases.
+> An AI-powered, zero-budget pharmaceutical workflow platform that combines an **OTC inventory & drug-catalogue system**, **IoT cold-chain sensor monitoring**, and a **GPT-4o pharmacovigilance / drug-interaction risk engine** — built end-to-end by a 7-person university team across 5 phases.
 
 **Version:** 0.1.0 · **Repository:** [`Eldasoky1/ECO-Pharma`](https://github.com/Eldasoky1/ECO-Pharma) (private) · **Author:** Ahmed El-Desouky, Technical Governance & AI Architecture Lead
 
@@ -87,7 +87,6 @@ The platform serves the **internal pharmacy team** through a web dashboard (fron
 | Fatma Mohamed | Clinical Pharmacy / Inventory Lead | `otc_inventory` (thresholds, storage zones, expiry) |
 | Fagr Ahmed | IoT / Hardware Engineer | Arduino/Wokwi firmware + sensor payloads |
 | Omar Hindawi | Backend Developer | Python models, services, interaction/pharma-data logic |
-| Zeina Wael | Cybersecurity Auditor | Security audit, gap sign-off |
 | Aya El-Hariry | Frontend Developer | Dashboard UI over the API contract |
 
 ---
@@ -528,7 +527,6 @@ Plus Omar's module tests (10), and the AI harness's 25-case validation set (`int
 | Dr. Mohamed Ibrahim | Pharmacovigilance | `drug_interactions`, risk grades, AI engine | ⏳ PENDING |
 | Fagr Ahmed | IoT Engineer | Arduino/Wokwi firmware | ✅ FIRMWARE DONE |
 | Omar Hindawi | Backend Developer | Python models/services, `pharma_data` | ✅ CODE DONE (PR #2) |
-| Zeina Wael | Cybersecurity | Audit, gap sign-off | ⏳ WAITING |
 | Aya El-Hariry | Frontend | Dashboard over API contract | 📖 AWARENESS |
 
 **Workflow rules:** reviews/decisions → reply to Ahmed (Linear) · code → push to GitHub + PR, Ahmed reviews & merges · migrations → `.sql` in `smart_eco_pharma/schema/`, Ahmed applies via Supabase SQL Editor.
@@ -574,7 +572,7 @@ Plus Omar's module tests (10), and the AI harness's 25-case validation set (`int
 2. **Model decision** (GPT-4o retired → current model + OpenAI vs OpenRouter) — unblocks the 25/25 harness.
 3. **Collect domain sign-off** from Fatma, Dr. Mohamed, Fagr (R1–R9 + GAPS 1–4).
 4. **Apply remaining migrations** to Supabase (002, 003) and verify RLS.
-5. **Close open security gaps** (GAP-004/005/006/009/011/012/014) then schedule Zeina's audit.
+5. **Close open security gaps** (GAP-004/005/006/009/011/012/014) then schedule the security audit.
 6. **Seed + deploy to Render**; smoke-test `/health` and the IoT ingestion path end-to-end.
 7. **Wire Mohamed's package into `pv_service`** (Structured Outputs + schema swap).
 8. **Deliverables (EJU-19):** final report, video, artifacts.
