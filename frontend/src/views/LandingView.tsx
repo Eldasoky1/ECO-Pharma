@@ -94,13 +94,6 @@ const TEAM: TeamCard[] = [
     initials: "AA",
     photoUrl: "/team/Aya.jpeg",
   },
-  {
-    id: "t8",
-    name: "Zeina Wael",
-    role: "ENG · Cybersecurity",
-    bio: "Models the Packet Tracer topology and applies ACL/VLAN controls plus conceptual attacks to harden the virtual network.",
-    initials: "ZW",
-  },
 ];
 
 const NAV_LINKS = [
