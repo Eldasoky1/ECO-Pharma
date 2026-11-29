@@ -22,7 +22,6 @@ this folder maps each issue to where its evidence sits in the workspace.
 | EJU-20 | Dr. Mohamed — PV (dup) | Done | `03_Interaction_Risk_Module/` |
 | EJU-15 | Fagr — Wokwi/Arduino | Backlog | `iot/firmware/` |
 | EJU-16 | Aya — Backend/Dashboard | Backlog | — |
-| EJU-17 | Zeina — Network/Security | Backlog | — |
 
 ## Notes
 - Duplicate issues: **EJU-14 vs EJU-20** both cover Dr. Mohamed's pharmacovigilance scope (see `_analysis/05_merged_ground_truth.md`).
