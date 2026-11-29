@@ -27,9 +27,7 @@
 | `da6fc7c9-2804-438c-aa40-c194a637fe80` | omar 320250068 (Omar Hindawi) | omar.320250068@ejust.edu.eg |
 | `4ce18bcd-38c0-4739-84cf-7e94e06932fd` | Fagr Ahmed | fagr.120250098@ejust.edu.eg |
 | `3866821d-8304-48eb-9802-5b92f4048742` | Aya Mohamed | aya.320240137@ejust.edu.eg |
-| `4abebc77-5789-4e8e-8d7b-0f49dc7b51c8` | Zaina Wael | zaina.320230019@ejust.edu.eg |
 
-*(Zeina Wael — issue EJU-17; no matching Linear account at query time.)*
 
 ---
 
@@ -51,7 +49,6 @@
 | EJU-20 | Dr. Mohamed — PV & AI Market Analysis (duplicate) | — | **Done** | 2026-07-18 | — | Created by Mohamed himself |
 | EJU-15 | Fagr — Wokwi Circuit & Arduino Logic | — | Backlog | — | Phase 2 | No account |
 | EJU-16 | Aya — Backend Integration, Dashboard & Deployment | — | Backlog | — | Phase 3 | No account |
-| EJU-17 | Zeina — Network Topology, ACL/VLAN & Security | — | Backlog | — | Phase 4 | No account |
 
 ---
 
@@ -79,7 +76,7 @@
 - Delivered interaction-risk prompt package (see Sub-Agent D) OUTSIDE Linear; not attached to any issue.
 - Omar is waiting on his handover.
 
-### Fagr Ahmed / Aya / Zeina
+### Fagr Ahmed / Aya
 - No Linear accounts; issues backlog. Fagr's firmware delivered out-of-band (see repo + session work).
 
 ---
