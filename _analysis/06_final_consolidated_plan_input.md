@@ -43,7 +43,7 @@
 | # | Task | Evidence / source | Depends on |
 |---|---|---|---|
 | T-11 | **QC/purity backend**: model/repository/router/endpoint for `purity_classification` | G-12 (GAPS #7) | — |
-| T-12 | **Close open security gaps**: GAP-004 (LLM response validation), GAP-005 (prompt injection), GAP-006 (caller-provided alert flags), GAP-008 (rate limit), GAP-009 (IoT RLS), GAP-011/012/014; then run Zeina's audit | G-13 | T-03 (for 004/005) |
+| T-12 | **Close open security gaps**: GAP-004 (LLM response validation), GAP-005 (prompt injection), GAP-006 (caller-provided alert flags), GAP-008 (rate limit), GAP-009 (IoT RLS), GAP-011/012/014; then run the security audit | G-13 | T-03 (for 004/005) |
 | T-13 | **Deploy**: Render web service + seed + `.env` provisioning; Phase 5 of PHASE_PROGRESS_REPORT | G-14 | T-02, T-08 |
 | T-14 | **Linear hygiene**: resolve EJU-14 vs EJU-20 duplicate for Dr. Mohamed scope | G-19 | — |
 
@@ -64,7 +64,6 @@
 | Final `risk_grade` severity decision | Dr. Mohamed | Clinical authority; his package is the input | G-01 |
 | Omar's Phase-1 code → GitHub push | Omar/Ahmed | Code lives only in Linear reports; repo incomplete | G-20 |
 | Aya's frontend/dashboard integration | Aya | Awaiting Omar handover | EJU-16 |
-| Zeina's security audit sign-off | Zeina | Audit checklist 8/14 unchecked | EJU-17 |
 | Render deployment authorization | Ahmed/user | Deferred by user decision | G-14 |
 | Model decision confirmation | Ahmed + Dr. Mohamed | START_HERE step 1 | G-10 |
 
