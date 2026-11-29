@@ -156,7 +156,7 @@ The Smart Eco-Pharma Hub backend has been built across 5 phases, progressing fro
 |---|---|---|
 | Architecture Summary | System architecture, data flow, and trust boundaries documented | `security/architecture_summary.md` |
 | Security Gap List | 15 gaps ranked by exploitability with current status | `security/gap_list.md` |
-| Audit Sign-Off Document | Pre-audit checklist for Zeina Wael (DRAFT) | `security/audit_signoff.md` |
+| Audit Sign-Off Document | Pre-audit checklist (DRAFT) | `security/audit_signoff.md` |
 | Gap Fixes Applied | 3 gaps FIXED, 2 PARTIALLY FIXED | See table below |
 
 ### Security Gap Resolution:
@@ -178,7 +178,7 @@ The Smart Eco-Pharma Hub backend has been built across 5 phases, progressing fro
 | Device-specific IoT authentication | Ahmed | Week 2 |
 | Server-side alert flag computation | Ahmed | Week 2 |
 | IoT RLS policy restriction | Ahmed | Week 2 |
-| Cybersecurity audit | Zeina Wael | Week 2–3 |
+| Cybersecurity audit | — | Week 2–3 |
 
 ---
 
