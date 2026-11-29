@@ -92,4 +92,4 @@ Branch: ahmed-eldesoky/progress-update-2026-08-09
 ---
 
 ## Phase E — Deferred (needs user/teammate)
-- Render deploy, Supabase SQL Editor runs, model decision, OpenAI key provisioning, Fatma migration_003, Omar code push, Zeina audit, Aya integration.
+- Render deploy, Supabase SQL Editor runs, model decision, OpenAI key provisioning, Fatma migration_003, Omar code push, security audit, Aya integration.
