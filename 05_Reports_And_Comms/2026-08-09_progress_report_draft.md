@@ -18,7 +18,7 @@
 | Dr. Mohamed | EJU-20 Done / EJU-14 Backlog | Interaction-risk package delivered (42 products, 20 interactions, 25 tests) — not committed/attached until now | ⚠️ Integrated on branch |
 | Fagr | EJU-15 Backlog | Firmware committed; `reading_id` format mismatch open | ⚠️ Partial |
 | Omar | EJU-11 In Progress | Phase 1 report posted (10/10 tests); code not yet pushed | ⚠️ Waiting on Dr. Mohamed |
-| Aya / Zeina | Backlog | No commits yet | ❌ Unverified |
+| Aya | Backlog | No commits yet | ❌ Unverified |
 
 ### 2. New this week (Ahmed)
 - **Dr. Mohamed's interaction-risk package integrated** into `smart_eco_pharma/interaction_risk/` on branch `ahmed-eldesoky/progress-update-2026-08-09` (system prompt, strict output schema, reference data, 25-case test set, harness).
@@ -37,7 +37,7 @@
 - **P3:** refresh stale docs (architecture_summary, PHASE_PROGRESS, TEAM_HANDOFF, README).
 
 ### 5. Parked (needs teammate)
-Fatma `migration_003` · Dr. Mohamed final severity sign-off · Omar code push · Aya integration · Zeina audit · Render authorization.
+Fatma `migration_003` · Dr. Mohamed final severity sign-off · Omar code push · Aya integration · Security audit · Render authorization.
 
 ---
 
