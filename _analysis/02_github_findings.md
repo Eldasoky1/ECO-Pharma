@@ -134,7 +134,6 @@ ECO PHARMA/
 | **Fagr Ahmed** | IoT/Hardware | `iot/firmware/*` (sketch.ino 194 lines, wokwi_diagram.json, libraries.txt, wokwi_project_info.txt, README.md); `iot_sensor_schema.json` relaxed to accept composite `reading_id` | `55c3ed7` (authored by Ahmed, "Add Fagr's IoT firmware") | Docs say ✅ FIRMWARE DONE; **payload-size + reading_id format still OPEN questions** |
 | **Fatma Mohamed** | Clinical pharmacy | No files authored. Pending: `migration_003_fatma_validation.sql` (NOT created), threshold decisions | — | ⏳ PENDING (GAPS #3, #8; 10 assumptions) |
 | **Dr. Mohamed Ibrahim** | Pharmacovigilance | No committed files. **WIP sits untracked in `temp_mohamed/`** (25-question test set, risk prompt templates, reference data, harness) — must be committed | untracked, no commit | ⏳ PENDING — `risk_grade` enum still PLACEHOLDER (GAPS #1, #4; ASSUMPTION-014) |
-| **Zeina Wael** | Cybersecurity | No files authored; reads `security/*` (authored by Ahmed). Audit NOT done | — | ⏳ WAITING — pre-audit checklist 8/14 unchecked; `audit_signoff.md` still DRAFT |
 | **Omar Hindawi** | Backend | Awareness only — no commits, no branches | — | 📖 no code pushed |
 | **Aya El-Hariry** | Frontend | Awareness only — no commits, no branches | — | 📖 no code pushed |
 
