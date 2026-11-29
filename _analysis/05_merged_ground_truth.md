@@ -28,7 +28,6 @@
 | **Fagr Ahmed** | EJU-15 Backlog (no account) | `iot/firmware/*` committed (sketch.ino 194 lines, Wokwi diagram, libraries, README) | ⚠️ PARTIAL | **`reading_id` UUID-vs-string mismatch** (`models/iot.py:31` UUID vs `iot_sensor_schema.json` "any string") → his `WOKWI-SIM-001-…` payloads would be rejected; payload-size + format still OPEN (TEAM_HANDOFF IOT-009/011) |
 | **Omar Hindawi** | EJU-11 **In Progress**; reports posted (07-16 x2, 08-07) | No code pushed to repo (no commits/branches) | ⚠️ PARTIAL | Phase 1 Progress Report exists on Linear (10/10 tests); **code not in GitHub** — handover to Aya pending; blocked on Dr. Mohamed's data (EJU-14) |
 | **Aya El-Hariry** | EJU-16 Backlog (no account) | No commits | ❌ UNVERIFIED | Awaiting Omar handover + backend integration |
-| **Zeina Wael** | EJU-17 Backlog (no account) | Reads `security/*` (authored by Ahmed); audit NOT done | ❌ UNVERIFIED | `audit_signoff.md` DRAFT — pre-audit checklist 8/14 unchecked |
 | **Eman Ayman (backend side)** | — | No pure QC/purity model/repository/router/endpoint exists | ⚠️ PARTIAL | GAPS #7: `purity_classification` schema exists, backend missing |
 
 ---
@@ -50,7 +49,6 @@
 | EJU-20 | Dr. Mohamed — PV (dup) | Done 07-18 | Archive package | ⚠️ | Same scope as EJU-14 |
 | EJU-15 | Fagr — Wokwi/Arduino | Backlog | firmware committed | ⚠️ | reading_id mismatch; no account |
 | EJU-16 | Aya — Backend/Dashboard | Backlog | — | ❌ | No account |
-| EJU-17 | Zeina — Network/Security | Backlog | — | ❌ | No account |
 | EJU-19 | Final Deliverables | Backlog | PHASE_PROGRESS_REPORT.md (v0.1.0) | ⚠️ | Phase 5 PENDING |
 
 ---
@@ -71,7 +69,7 @@
 | G-10 | Model decision (GPT-4o retired vs GPT-5.x) + key path (OpenAI vs OpenRouter) undecided | D §5.1–5.2, A | Ahmed + Dr. Mohamed | **Yes** (harness can't run as-is) |
 | G-11 | No seed script for catalog(42)/interactions(20) into DB; group rules need expansion | D §5.5 | Ahmed | Yes (integration) |
 | G-12 | No QC/purity backend (model/repo/router/endpoint) despite schema | B §5b4 | Ahmed/Eman | Medium |
-| G-13 | Open security gaps: GAP-004/005/006/008/009/011/012/014 | B §5b3 | Ahmed/Zeina | Medium (deploy) |
+| G-13 | Open security gaps: GAP-004/005/006/008/009/011/012/014 | B §5b3 | Ahmed | Medium (deploy) |
 | G-14 | Deployment not done: Render, seed, `.env` provisioning; PHASE_PROGRESS Phase 5 PENDING | B §5b5 | Ahmed/Aya | Medium |
 | G-15 | `security/architecture_summary.md` stale (no-JWT claim, old table name) | B §5d1, §5d8 | Ahmed | Low |
 | G-16 | PHASE_PROGRESS claims `alert_type` enum; TEAM_HANDOFF lists non-existent `test_drug.py`; README stub | B §5d4–5d6 | Ahmed | Low |
