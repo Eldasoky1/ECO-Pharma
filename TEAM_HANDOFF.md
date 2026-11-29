@@ -26,7 +26,6 @@ Each team member below has specific assumptions that require your sign-off befor
 | **Fatma Mohamed** | Clinical Pharmacy / Inventory | ⏳ PENDING | `smart_eco_pharma/schema/schema_contract.md` (section 4: otc_inventory), `smart_eco_pharma/schema/assumption_log.md`, `iot/assumption_log.md` | Validate 10 assumptions (storage format, temperature zones, thresholds). Reply with decisions. | **Reply to Ahmed** — send your 10 decisions. Ahmed will create `migration_003_fatma_validation.sql`. |
 | **Dr. Mohamed Ibrahim** | Pharmacovigilance | ⏳ PENDING | `smart_eco_pharma/schema/schema_contract.md` (section 5: drug_interactions), `smart_eco_pharma/schema/assumption_log.md`, `docs/GAPS.md` | Validate or correct `risk_grade` enum values. **Patient safety critical.** | **Reply to Ahmed** — send your corrected `risk_grade` enum. Ahmed will update schema + GAPS.md. |
 | **Fagr Ahmed** | IoT / Hardware Engineer | ✅ FIRMWARE DONE | `iot/firmware/sketch.ino`, `iot/firmware/wokwi_diagram.json`, `iot/firmware/README.md`, `iot/iot_sensor_schema.json` | Payload size < 512 bytes? Confirm reading_id format acceptable. | **Reply to Ahmed** — confirm payload size + reading_id format. Ahmed will update schema if needed. |
-| **Zeina Wael** | Cybersecurity Auditor | ⏳ WAITING | `security/architecture_summary.md`, `security/gap_list.md`, `security/audit_signoff.md`, `smart_eco_pharma/auth.py` | Review fixed gaps. Schedule audit when HIGH/MEDIUM gaps are closed. | **Reply to Ahmed** — confirm audit schedule. Ahmed will coordinate timing with the team. |
 | **Omar Hindawi** | Backend Developer | 📖 AWARENESS | `smart_eco_pharma/schema/schema_contract.md`, `docs/api_contract.md`, `docs/GAPS.md` | Review schema + API. QC endpoints not scoped yet. | **Push to GitHub** — create a branch, push your code, open a PR. Ahmed reviews and merges. |
 | **Aya El-Hariry** | Frontend Developer | 📖 AWARENESS | `smart_eco_pharma/schema/schema_contract.md`, `docs/api_contract.md`, `docs/GAPS.md` | Review schema + API for UI form design. | **Push to GitHub** — create a branch, push your code, open a PR. Ahmed reviews and merges. |
 | **Ahmed El-Desouky** | Technical Governance & AI Lead | 🔧 OWNER | ALL FILES | Run migration SQL, deploy to Render, collect team responses. | **Push to GitHub** — after collecting all responses, push final changes and deploy. |
@@ -55,11 +54,11 @@ Each team member below has specific assumptions that require your sign-off befor
 | `docs/` | `GAPS.md` | Known gaps & action items | Ahmed, Dr. Mohamed |
 | `docs/` | `api_contract.md` | 16 API endpoints documentation | Omar, Aya |
 | `docs/` | `mcp_tool_schemas.json` | MCP tool definitions | Ahmed |
-| `security/` | `architecture_summary.md` | System architecture & data flow | **Zeina** |
-| `security/` | `gap_list.md` | 15 security gaps with status | **Zeina**, Ahmed |
-| `security/` | `audit_signoff.md` | Audit sign-off document (DRAFT) | **Zeina**, Ahmed |
+| `security/` | `architecture_summary.md` | System architecture & data flow | — |
+| `security/` | `gap_list.md` | 15 security gaps with status | Ahmed |
+| `security/` | `audit_signoff.md` | Audit sign-off document (DRAFT) | Ahmed |
 | `smart_eco_pharma/` | `main.py` | FastAPI app entry point | Omar |
-| `smart_eco_pharma/` | `auth.py` | JWT authentication | Zeina, Omar |
+| `smart_eco_pharma/` | `auth.py` | JWT authentication | Omar |
 | `smart_eco_pharma/` | `config.py` | Settings (env vars) | Omar |
 | `smart_eco_pharma/` | `database.py` | Supabase client setup | Omar |
 | `smart_eco_pharma/models/` | `drug.py` | Drug Pydantic models | Omar |
@@ -207,26 +206,6 @@ Each team member below has specific assumptions that require your sign-off befor
 
 ---
 
-## 5. Zeina Wael — Cybersecurity Auditor
-
-**Phase:** 4 — Security Review
-**What I need from you:** Review the security audit documentation and conduct the cybersecurity audit once gaps are closed.
-
-**Current security status:**
-- 3 gaps FIXED (JWT auth, table name alignment, Dockerfile cleanup)
-- 2 gaps PARTIALLY FIXED (IoT device auth, storage_location validation)
-- 8 gaps OPEN (see gap_list.md for details)
-
-**Files to review:**
-- `security/architecture_summary.md` — System architecture and data flow
-- `security/gap_list.md` — All 15 gaps with current status
-- `security/audit_signoff.md` — Audit sign-off document (DRAFT)
-- `smart_eco_pharma/auth.py` — JWT authentication implementation
-
-**Action required:** Review the fixed gaps. Schedule the audit once all HIGH and MEDIUM gaps are closed. The pre-audit checklist in `audit_signoff.md` tracks remaining items.
-
----
-
 ## 6. Ahmed El-Desouky — Technical Governance & AI Architecture Lead
 
 **Phase:** All Phases — Owner
@@ -263,7 +242,7 @@ VALUES (
 | Inventory thresholds confirmed | Fatma | Week 1 |
 | IoT payload contract confirmed | Fagr | Week 1 |
 | All HIGH/MEDIUM security gaps closed | Ahmed | Week 2 |
-| Cybersecurity audit | Zeina | Week 2 |
+| Cybersecurity audit | — | Week 2 |
 | Production deployment | Ahmed | Week 3 |
 
 ---
