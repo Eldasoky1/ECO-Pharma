@@ -24,7 +24,6 @@
 | **Fagr Ahmed** | IoT / Hardware Engineer | `iot/firmware/sketch.ino`, `iot/firmware/wokwi_diagram.json`, `iot/firmware/README.md`, `iot/iot_sensor_schema.json`, `iot/iot_example_normal.json`, `iot/iot_example_alert.json` | Confirm Wokwi string payloads (`WOKWI-SIM-001-…`) ingest against TEXT `reading_id` (now supported) | **Reply to Ahmed** + push firmware updates via PR | Ahmed (deploy) |
 | **Omar Hindawi** | Backend Developer | `smart_eco_pharma/models/*.py`, `smart_eco_pharma/routers/*.py`, `smart_eco_pharma/services/*.py`, `docs/api_contract.md` | Push Phase 1 code; align risk output to `severity`/`source`/`confidence` | **Push to GitHub** — branch + PR → Ahmed merges | Dr. Mohamed |
 | **Aya El-Hariry** | Frontend Developer | `docs/api_contract.md`, `docs/mcp_tool_schemas.json`, `smart_eco_pharma/schema/schema_contract.md` | Wire `severity`/`source`/`confidence` + archive-style risk display | **Push to GitHub** — branch + PR → Ahmed merges | Ahmed (deploy) |
-| **Zeina Wael** | Cybersecurity Auditor | `security/architecture_summary.md`, `security/gap_list.md`, `security/audit_signoff.md`, `smart_eco_pharma/auth.py` | Security audit of new columns + RLS on `drug_interactions` | **Reply to Ahmed** (sign-off) or push to GitHub | — |
 
 ## Backlog / stretch
 
