@@ -130,7 +130,6 @@ All schema changes were verified with targeted `information_schema` queries befo
 | **Fagr Ahmed** | IoT / Hardware Engineer | `iot/firmware/sketch.ino`, `iot/firmware/wokwi_diagram.json`, `iot/firmware/README.md`, `iot/iot_sensor_schema.json`, `iot/iot_example_normal.json`, `iot/iot_example_alert.json` | Confirm Wokwi `WOKWI-SIM-001-…` string payloads ingest against TEXT `reading_id` (now supported) | **Reply to Ahmed** + push firmware updates to GitHub (PR) |
 | **Omar Hindawi** | Backend Developer | `smart_eco_pharma/models/*.py`, `smart_eco_pharma/routers/*.py`, `smart_eco_pharma/services/*.py`, `docs/api_contract.md` | Push Phase 1 code; align risk output to new `severity`/`source`/`confidence` columns | **Push to GitHub** — branch + PR → Ahmed reviews/merges |
 | **Aya El-Hariry** | Frontend Developer | `docs/api_contract.md`, `docs/mcp_tool_schemas.json`, `smart_eco_pharma/schema/schema_contract.md` (UI form design) | Frontend wiring of `severity`/`source`/`confidence` + archive-style risk display | **Push to GitHub** — branch + PR → Ahmed reviews/merges |
-| **Zeina Wael** | Cybersecurity Auditor | `security/architecture_summary.md`, `security/gap_list.md`, `security/audit_signoff.md`, `smart_eco_pharma/auth.py` | Audit new columns + RLS on `drug_interactions` | **Reply to Ahmed** (sign-off file) or push to GitHub |
 
 ---
 
