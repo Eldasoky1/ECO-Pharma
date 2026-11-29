@@ -61,7 +61,7 @@ I, Ahmed El-Desouky, Technical Governance & AI Architecture Lead, confirm that t
 
 ---
 
-## Pre-Audit Checklist for Zeina Wael
+## Pre-Audit Checklist
 
 Before the cybersecurity audit, the following must be completed:
 
@@ -90,7 +90,7 @@ Once all HIGH and MEDIUM gaps are resolved, this document should be updated to:
 
 > All HIGH and MEDIUM exploitability gaps identified in gap_list.md have been closed as of **[DATE]**.
 >
-> The system is ready for cybersecurity audit by Zeina Wael.
+> The system is ready for cybersecurity audit.
 
 **Prepared by:** Ahmed El-Desouky, Technical Governance & AI Architecture Lead
 **Date:** 2026-07-15
